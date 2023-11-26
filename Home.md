@@ -67,7 +67,7 @@ interactive
 There are some small mods (currently only 2) that can be added to your custom mod. These mods can be added by simply adding special lines (see examples and explanations [here](https://github.com/azakhi/GDModdingTool/blob/master/Example%20Configurations/config_ALL.txt)).
 Usage:
 ```
-$AddStasher
+$AddCaravanExtreme
 ```
 
 **Customizations**
