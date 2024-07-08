@@ -90,7 +90,10 @@ After program finishes, you will have modified source files in the folder define
 If files are under game mods folder, database files can be compiled using `AssetManager.exe` that can be found in base game folder. From top menu select `Mod > Select > YourModName`. Then from top menu select `Build > Build`. Wait for program to complete compilation.
 
 ### Compiling Archives
-If you didn't use any additional mod are didn't add other files yourself, this step is not required. If files are under game mods folder, archive files can be compiled using `AssetManager.exe` that can be found in base game folder. From top menu select `Mod > Select > YourModName`. Then from top menu select `Archive > Build...`. Wait for program to complete compilation.
+If you didn't use any additional mod or didn't add other files yourself, this step is not required. If files are under game mods folder, archive files can be compiled using `AssetManager.exe` that can be found in base game folder. From top menu select `Mod > Select > YourModName`. Then from top menu select `Archive > Build...`. Wait for program to complete compilation.
+
+### Compiling with Caravan & Backpack
+Building your mod through Asset Manager might remove assets inside Caravan & Backpack mod. To fix this, copy `OptionalMods\CaravanExtreme\CopyOnly\resources` folder into `Grim Dawn\mods\Your Mod`.
 
 ### Activating Mod
 After mod files are compiled, you can choose mod in game through Custom Game.
